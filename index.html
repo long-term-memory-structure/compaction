@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Claude Code&#x27;s compaction doesn&#x27;t delete your history. It re-roots it.</title>
+<title>Claude Code&#x27;s compaction doesn&#x27;t delete your history</title>
 <meta name="description" content="Claude Code&#x27;s /compact swaps the model&#x27;s context for a summary; the transcript on disk keeps every record. What each model keeps, and how to get it back.">
+<meta name="author" content="Ohav Ben Yanai">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://compaction.ltms.sh/">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Long-Term Memory Structure">
-<meta property="og:title" content="Claude Code&#x27;s compaction doesn&#x27;t delete your history. It re-roots it.">
+<meta property="og:site_name" content="Compaction, measured">
+<meta property="og:title" content="Claude Code&#x27;s compaction doesn&#x27;t delete your history">
 <meta property="og:description" content="Claude Code&#x27;s /compact swaps the model&#x27;s context for a summary; the transcript on disk keeps every record. What each model keeps, and how to get it back.">
 <meta property="og:url" content="https://compaction.ltms.sh/">
 <meta property="og:locale" content="en_US">
@@ -18,11 +20,14 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="The Long-Term Memory Structure logo, and under it the sentences: Claude Code’s compaction doesn’t delete your history. It re-roots it.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@ohavbenyanai">
 <meta name="twitter:image:alt" content="The Long-Term Memory Structure logo, and under it the sentences: Claude Code’s compaction doesn’t delete your history. It re-roots it.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f7f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11171a" media="(prefers-color-scheme: dark)">
 <style>
 :root {
   /* Layout: one reading column of about 68 characters; the drawing and the tables take the column's full width and
@@ -119,19 +124,44 @@ footer p { margin: 0 0 0.4rem; }
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "Person",
+   "@id": "https://persistentsubstrate.com/#ohav-ben-yanai",
+   "name": "Ohav Ben Yanai",
+   "alternateName": "אוהב בן ינאי",
+   "url": "https://persistentsubstrate.com/",
+   "sameAs": [
+    "https://github.com/ohavben",
+    "https://www.linkedin.com/in/ohavb/",
+    "https://x.com/ohavbenyanai",
+    "https://www.npmjs.com/~oby1"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://compaction.ltms.sh/#site",
+   "url": "https://compaction.ltms.sh/",
+   "name": "Compaction, measured",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://persistentsubstrate.com/#ohav-ben-yanai"
+   }
+  },
+  {
    "@type": "TechArticle",
+   "@id": "https://compaction.ltms.sh/#work",
+   "url": "https://compaction.ltms.sh/",
    "headline": "Claude Code's compaction doesn't delete your history. It re-roots it.",
    "description": "Claude Code's /compact swaps the model's context for a summary; the transcript on disk keeps every record. What each model keeps, and how to get it back.",
+   "inLanguage": "en",
    "datePublished": "2026-10-18",
-   "dateModified": "2026-10-18",
    "author": {
-    "@type": "Person",
-    "name": "Ohav Ben Yanai"
+    "@id": "https://persistentsubstrate.com/#ohav-ben-yanai"
    },
+   "creditText": "Built by Ohav Ben Yanai (אוהב בן ינאי) with Claude Code agents that I direct: I set the design and the rules, review the work, and make every release decision.",
    "publisher": {
     "@type": "Organization",
     "name": "Long-Term Memory Structure",
-    "url": "https://github.com/long-term-memory-structure/long-term-memory-structure"
+    "url": "https://ltms.sh/"
    },
    "mainEntityOfPage": "https://compaction.ltms.sh/"
   },
@@ -333,7 +363,8 @@ footer p { margin: 0 0 0.4rem; }
 <p>Not tested: automatic compaction at the context limit, <code>/compact</code> with instructions, sessions with tool calls before the compaction, and more than one run on Opus or on Sonnet. The reason for the Haiku summaries is our guess, not a measurement.</p>
 </article>
 <footer>
-<p><a href="https://github.com/long-term-memory-structure/long-term-memory-structure">Long-Term Memory Structure</a> reads Claude Code transcripts across their compactions and prints an index of them. It is free and open source, under the MIT license.</p>
+<p>Built by <a rel="author" href="https://persistentsubstrate.com/">Ohav Ben Yanai (<span lang="he" dir="rtl">אוהב בן ינאי</span>)</a> with Claude Code agents that I direct: I set the design and the rules, review the work, and make every release decision.</p>
+<p><a href="https://ltms.sh/">Long-Term Memory Structure</a> reads Claude Code transcripts across their compactions and prints an index of them. It is free and open source, under the MIT license.</p>
 <p>Long-Term Memory Structure is an independent project. It is not affiliated with or endorsed by Anthropic.</p>
 </footer>
 </div>
